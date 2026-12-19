@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
 | [0994-rotting-oranges](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0994-rotting-oranges) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -29,4 +30,24 @@
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
