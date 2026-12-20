@@ -8,6 +8,7 @@
 | [0994-rotting-oranges](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0994-rotting-oranges) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -50,4 +51,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
