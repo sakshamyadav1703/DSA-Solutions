@@ -12,6 +12,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [1992-find-all-groups-of-farmland](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
@@ -54,9 +55,22 @@
 ## Stack
 |  |
 | ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [2104-sum-of-subarray-ranges](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Linked List
+|  |
+| ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Tree
+|  |
+| ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Binary Tree
+|  |
+| ------- |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 <!---LeetCode Topics End-->
