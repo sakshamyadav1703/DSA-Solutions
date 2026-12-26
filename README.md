@@ -9,6 +9,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2104-sum-of-subarray-ranges](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -36,6 +37,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -44,6 +46,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0169-majority-element) |
+| [3842-toggle-light-bulbs](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -73,4 +76,8 @@
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/sakshamyadav1703/DSA-Solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
